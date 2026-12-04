@@ -2,10 +2,11 @@ export const profile = {
   name: "Krishna Bhatia",
   compactName: "Krishna B",
   location: "India",
-  headline: "Quantum AI Researcher · Quantum Reservoir Computing · Scientific ML · Quantum Technology Policy",
+  headline: "Quantum AI Researcher · Quantum Reservoir & Neuromorphic Computing · Scientific ML · Quantum Technology Policy",
   signature: "ρₜ → hₜᑫ → π*",
   thesis: "Quantum systems → intelligence → decisions",
-  bio: "Research Associate at Fractal Analytics’ QuantumAI Lab working on quantum machine learning, quantum reservoir computing, scientific machine learning, quantum control, temporal and dynamical learning, and hybrid quantum-classical systems. I also contribute to quantum-technology policy and ecosystem research through QETCI, with an emerging finance lens around uncertainty, resource allocation, deep technology, and decision-making.",
+  bio: "Research Associate at Fractal Analytics’ QuantumAI Lab working on quantum machine learning, quantum reservoir computing, scientific machine learning, quantum control, temporal and dynamical learning, and hybrid quantum-classical systems. I also contribute to quantum-technology policy and ecosystem research through QETCI, with developing research interests in mathematical machine learning, quantum software and networking, financial machine learning, uncertainty, and resource allocation.",
+  reviewed: "4 Dec 2026",
   publicNote: "This site includes public, accepted, published, presented, and openly available work only. Confidential and under-review research is intentionally excluded.",
   email: "soulfulkrishna@gmail.com",
   links: {
@@ -13,7 +14,7 @@ export const profile = {
     linkedin: "https://www.linkedin.com/in/soulfulkrishna",
     scholar: "https://scholar.google.com/citations?hl=en&user=Obbx1VYAAAAJ",
     openreview: "https://openreview.net/profile?id=~Krishna_Bhatia1",
-    website: "https://soulfulkrishna.github.io"
+    website: "https://soulfulkrishna.is-a.dev"
   }
 };
 
@@ -24,7 +25,12 @@ export const researchAreas = [
   "Quantum Control & Open Systems",
   "Quantum Neuromorphic / Temporal Learning",
   "Graph & Agentic Methods for Quantum Design",
-  "Quantum Technology Policy"
+  "Quantum Technology Policy",
+  "Mathematical Foundations of ML",
+  "Quantum Software Engineering & Networking",
+  "Quantum NLP & Computer Vision",
+  "Resource-Aware Quantum Computing & Sustainability",
+  "Financial Machine Learning"
 ];
 
 export const researchPrograms = [
@@ -46,7 +52,7 @@ export const researchPrograms = [
   {
     title: "DECIDE",
     subtitle: "Decision-making under uncertainty",
-    body: "An emerging layer connecting finance training with uncertainty, resource allocation, optimization, technology strategy and the economics of deep technology."
+    body: "A developing research direction connecting finance training with financial machine learning, temporal forecasting, uncertainty, resource allocation and technology strategy."
   }
 ];
 
@@ -87,11 +93,11 @@ export const experience = [
     note: "Mentoring quantum-computing research projects, including QIntern 2026 work on quantum reservoir memory for continuous-time temporal graph learning and quantum-network optimization."
   },
   {
-    role: "Visiting Researcher / Research Collaborator",
+    role: "Former Visiting Researcher / Research Collaboration",
     org: "Purdue University — QSEI / CLAN Lab",
-    period: "Aug 2024 — Present",
+    period: "Aug 2024 — Jun 2025 (formal visiting period)",
     location: "Remote collaboration",
-    note: "Ongoing research collaboration in quantum neuromorphic computing and quantum machine learning. The formal visiting-research period ran Aug 2024–Jun 2025; collaboration continues through manuscript development and new research discussions on quantum perceptrons, reservoir-style extensions and learning dynamics."
+    note: "Project-based research in quantum neuromorphic computing and quantum machine learning during the formal visiting period, including quantum perceptrons and reservoir-style learning dynamics. Subsequent manuscript collaboration is distinct from a formal appointment."
   },
   {
     role: "Lead QIntern",
@@ -167,6 +173,13 @@ export const education = [
 ];
 
 export const publications = [
+  {"year":2026,"status":"Accepted · Technical paper","title":"Quantum Reservoir Computing with a Temporal Convolutional Readout for Optical Equalization and Forecasting","authors":"Krishna Bhatia · Bhavin Makwana · Manjunath Joshi · Shalini Devendrababu","venue":"IEEE Quantum Week / QCE 2026 · QML track","href":"https://qce.quantum.ieee.org/2026/qce26-schedule/qml-schedule/"},
+  {"year":2026,"status":"Preprint","title":"Uncertainty Gated Quantum Kernel Residuals for Face Verification","authors":"Krishna Bhatia · Kavita Choudhary · Ram Prakash Sharma · Pruthwik Mishra · Praveen Kumar Chandaliya","venue":"arXiv:2611.38592","href":"https://arxiv.org/abs/2611.38592"},
+  {"year":2026,"status":"Accepted / Preprint","title":"QEVOLVE-Bench: A Seed Benchmark for Quantum SDK Evolution and Repair Planning","authors":"Krishna Bhatia · Gautami Sanjay Naik","venue":"Q-SET 2026 · arXiv:2609.29492","href":"https://arxiv.org/abs/2609.29492"},
+  {"year":2026,"status":"Preprint / Conference poster","title":"Scaling Hindi Quantum Natural Language Processing through Automatic Pregroup Supertagging","authors":"Gautami Sanjay Naik · Krishna Bhatia · Mithun Paul Saint-Germain · H Aswath Babu","venue":"arXiv:2609.13721 · related QNLPAI 2026 poster","href":"https://arxiv.org/abs/2609.13721"},
+  {"year":2026,"status":"Preprint","title":"Seasonal and Quantum-inspired Models for Neutron Monitor Time Series Forecasting","authors":"Krishna Bhatia · Shalini Devendrababu · Srinjoy Ganguly","venue":"Computing Conference 2026 · arXiv:2609.30281","href":"https://arxiv.org/abs/2609.30281"},
+  {"year":2026,"status":"Conference poster","title":"QGENT: Semantic Parameter Generation for OOV Robustness in Quantum NLP","authors":"Gautami Sanjay Naik · Krishna Bhatia · Mithun Paul Saint-Germain · Aswath Babu H","venue":"QNLPAI 2026 · Poster programme","href":"https://qnlp.ai/speakers.html"},
+  {"year":2026,"status":"Accepted · Workshop paper","title":"Auditing Neural-Torus Preservation in Quantum Reservoirs: Geometry, Topology, and Input Accessibility","authors":"Krishna Bhatia","venue":"NeurReps @ NeurIPS 2026 · archival link pending","href":"https://openreview.net/profile?id=~Krishna_Bhatia1"},
   {
     year: 2026,
     status: "Published",
@@ -179,9 +192,9 @@ export const publications = [
     year: 2026,
     status: "Conference",
     title: "Partial-Moment PINNs for Caldeira–Leggett Parameter Learning in Quantum Brownian Motion",
-    authors: "Krishna Bhatia and collaborators",
-    venue: "IJCNN / IEEE WCCI 2026",
-    href: "https://wcci.klinkhamergroup.com/papers/file_index.html"
+    authors: "Krishna Bhatia",
+    venue: "IJCNN / IEEE WCCI 2026 · arXiv:2608.23093",
+    href: "https://arxiv.org/abs/2608.23093"
   },
   {
     year: 2026,
@@ -204,7 +217,7 @@ export const publications = [
     status: "Workshop Poster",
     title: "Kraus Constrained Sequence Learning for Quantum Trajectories from Continuous Measurement",
     authors: "Priyanshi Singh · Krishna Bhatia",
-    venue: "ICLR 2026 · AI & PDE Workshop",
+    venue: "ICLR 2026 · Workshop poster",
     href: "https://openreview.net/pdf?id=8lrEG5lqVB"
   },
   {
@@ -250,18 +263,18 @@ export const publications = [
   {
     year: 2025,
     status: "Preprint",
-    title: "Sustainable NARMA-10 Benchmarking for Quantum Reservoir Computing",
+    title: "Sustained Performance and Energy Accounting for Nonlinear Forecasting Across Classical and Simulated Quantum Models",
     authors: "Avyay Kodali · Priyanshi Singh · Pranay Pandey · Krishna Bhatia · Shalini Devendrababu · Srinjoy Ganguly",
     venue: "QIntern 2025 research output · arXiv:2510.25183",
     href: "https://arxiv.org/abs/2510.25183"
   },
   {
-    year: 2025,
+    year: 2026,
     status: "Published",
     title: "Evaluating Near-Term Quantum Machine Learning for Face Recognition",
     authors: "Krishna Bhatia · Praveen Kumar Chandaliya · Shalini Devendrababu",
-    venue: "AI for Forensics and Biometric Applications (AIFB) 2025",
-    href: "https://sites.google.com/aid.svnit.ac.in/drpraveenkumarchandaliya/publications"
+    venue: "Springer CCIS · ICAIFB 2025 proceedings (2026)",
+    href: "https://link.springer.com/book/10.1007/978-3-032-28138-8"
   },
   {
     year: 2026,
@@ -348,5 +361,9 @@ export const highlights = [
   "IJCNN / IEEE WCCI 2026 — accepted research + Session Chair",
   "QNRL @ WCCI 2026 — accepted research",
   "QETCI — quantum-technology policy research",
-  "Purdue QSEI / CLAN Lab — ongoing research collaboration"
+  "IEEE QCE 2026 — optical equalization and forecasting technical paper",
+  "NeurReps @ NeurIPS 2026 — accepted neural-representation audit",
+  "Q-SET 2026 — QEVOLVE-Bench",
+  "Quantum Nexus Global — Founding Vice President",
+  "Purdue QSEI / CLAN Lab — formal visiting research, Aug 2024–Jun 2025"
 ];
