@@ -65,7 +65,7 @@ export const experience = [
     note: "Research across quantum machine learning, quantum reservoir computing, scientific machine learning, temporal learning and hybrid quantum-classical systems, including physics-informed forecasting, open-system identification, quantum control and AI-assisted quantum-system design."
   },
   {
-    role: "Founding Vice President",
+    role: "Founding Executive Director",
     org: "Quantum Nexus Global",
     period: "Sep 2026 — Present",
     location: "Global",
@@ -364,6 +364,6 @@ export const highlights = [
   "IEEE QCE 2026 — optical equalization and forecasting technical paper",
   "NeurReps @ NeurIPS 2026 — accepted neural-representation audit",
   "Q-SET 2026 — QEVOLVE-Bench",
-  "Quantum Nexus Global — Founding Vice President",
+  "Quantum Nexus Global — Founding Executive Director",
   "Purdue QSEI / CLAN Lab — formal visiting research, Aug 2024–Jun 2025"
 ];
