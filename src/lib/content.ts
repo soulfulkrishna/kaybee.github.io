@@ -173,6 +173,7 @@ export const education = [
 ];
 
 export const publications = [
+  {"year":2025,"status":"Published · Book chapter","title":"Quantum Security in 6G Networks","authors":"Krishna (Krishna Bhatia) · Param Pathak","venue":"Sustainable Blind Quantum Computing · Walter de Gruyter · Chapter 11, pp. 273–304","href":"https://doi.org/10.1515/9783111264349-011"},
   {"year":2026,"status":"Accepted · Proceedings forthcoming","title":"Robust Reservoir Fusion for Multimodal Stress and Activity Recognition under Missing Sensors","authors":"Manya Ahuja · Krishna Bhatia · Chun-Yu Lin","venue":"ADCIS 2026 · Paper 833 · Springer LNNS proceedings forthcoming","href":"https://scrs.in/conference/adcis2026/page/ADCIS_2026_Program_Schedule"},
   {"year":2026,"status":"Accepted · Workshop paper","title":"Scrambling Is Not Role Reversal: Karaka-Typed Pregroup Representations of Hindi Word Order in Classical and Quantum Models","authors":"Krishna Bhatia (full author list pending verification)","venue":"QuantumNLP 2026 @ ICON 2026 · Gauhati University","href":"https://qnlp.in/"},
   {"year":2026,"status":"Accepted · Conference paper","title":"DermaScan: Task-Structured Circuit-Budget Routing for Hybrid Quantum Attention in Dermoscopic Segmentation","authors":"Avyay Kodali · Krishna Bhatia","venue":"IEEE 2nd International Conference on Quantum Artificial Intelligence (QAI 2026)","href":"https://attend.ieee.org/qai-2026/"},
