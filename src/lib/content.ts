@@ -174,25 +174,56 @@ export const education = [
 
 export const publications = [
   {"year":2027,"status":"Accepted · Completed research paper","title":"From Adoption to Responsible Orchestration: Quantum Technologies in Organizational Information Infrastructures","authors":"Krishna Bhatia","venue":"3rd India Conference on Information Systems (InCIS 2027) · IIT Madras · Track 3: Digital Technologies Transforming Business","href":"https://doms.iitm.ac.in/incis2027/cfs/overview"},
-  {"year":2026,"status":"Accepted · Conference paper","title":"CS³R: A Dharma-Derived Framework for Sustainable and Spiritually Responsible Organizations","authors":"Krishna Bhatia","venue":"SUSCON XIII · 13th International Conference on Sustainability · IIM Shillong","href":"https://www.iimshillong.ac.in/events-and-conferences/conferences/suscon"},
-  {"year":2025,"status":"Published · Book chapter","title":"Quantum Security in 6G Networks","authors":"Krishna (Krishna Bhatia) · Param Pathak","venue":"Sustainable Blind Quantum Computing · Walter de Gruyter · Chapter 11, pp. 273–304","href":"https://doi.org/10.1515/9783111264349-011"},
-  {"year":2026,"status":"Accepted · Proceedings forthcoming","title":"Robust Reservoir Fusion for Multimodal Stress and Activity Recognition under Missing Sensors","authors":"Manya Ahuja · Krishna Bhatia · Chun-Yu Lin","venue":"ADCIS 2026 · Paper 833 · Springer LNNS proceedings forthcoming","href":"https://scrs.in/conference/adcis2026/page/ADCIS_2026_Program_Schedule"},
   {"year":2026,"status":"Accepted · Workshop paper","title":"Scrambling Is Not Role Reversal: Karaka-Typed Pregroup Representations of Hindi Word Order in Classical and Quantum Models","authors":"Krishna Bhatia (full author list pending verification)","venue":"QuantumNLP 2026 @ ICON 2026 · Gauhati University","href":"https://qnlp.in/"},
-  {"year":2026,"status":"Accepted · Conference paper","title":"DermaScan: Task-Structured Circuit-Budget Routing for Hybrid Quantum Attention in Dermoscopic Segmentation","authors":"Avyay Kodali · Krishna Bhatia","venue":"IEEE 2nd International Conference on Quantum Artificial Intelligence (QAI 2026)","href":"https://attend.ieee.org/qai-2026/"},
-  {"year":2026,"status":"Accepted · Technical paper","title":"Quantum Reservoir Computing with a Temporal Convolutional Readout for Optical Equalization and Forecasting","authors":"Krishna Bhatia · Bhavin Makwana · Manjunath Joshi · Shalini Devendrababu","venue":"IEEE Quantum Week / QCE 2026 · QML track","href":"https://qce.quantum.ieee.org/2026/qce26-schedule/qml-schedule/"},
   {"year":2026,"status":"Accepted / Preprint","title":"Uncertainty Gated Quantum Kernel Residuals for Face Verification","authors":"Krishna Bhatia · Kavita Choudhary · Ram Prakash Sharma · Pruthwik Mishra · Praveen Kumar Chandaliya","venue":"AIFB 2026 · arXiv:2611.38592","href":"https://arxiv.org/abs/2611.38592"},
-  {"year":2026,"status":"Accepted / Preprint","title":"QEVOLVE-Bench: A Seed Benchmark for Quantum SDK Evolution and Repair Planning","authors":"Krishna Bhatia · Gautami Sanjay Naik","venue":"Q-SET 2026 · arXiv:2609.29492","href":"https://arxiv.org/abs/2609.29492"},
-  {"year":2026,"status":"Preprint / Conference poster","title":"Scaling Hindi Quantum Natural Language Processing through Automatic Pregroup Supertagging","authors":"Gautami Sanjay Naik · Krishna Bhatia · Mithun Paul Saint-Germain · H Aswath Babu","venue":"arXiv:2609.13721 · related QNLPAI 2026 poster","href":"https://arxiv.org/abs/2609.13721"},
-  {"year":2026,"status":"Preprint","title":"Seasonal and Quantum-inspired Models for Neutron Monitor Time Series Forecasting","authors":"Krishna Bhatia · Shalini Devendrababu · Srinjoy Ganguly","venue":"Computing Conference 2026 · arXiv:2609.30281","href":"https://arxiv.org/abs/2609.30281"},
-  {"year":2026,"status":"Conference poster","title":"QGENT: Semantic Parameter Generation for OOV Robustness in Quantum NLP","authors":"Gautami Sanjay Naik · Krishna Bhatia · Mithun Paul Saint-Germain · Aswath Babu H","venue":"QNLPAI 2026 · Poster programme","href":"https://qnlp.ai/speakers.html"},
+  {"year":2026,"status":"Accepted · Conference paper","title":"DermaScan: Task-Structured Circuit-Budget Routing for Hybrid Quantum Attention in Dermoscopic Segmentation","authors":"Avyay Kodali · Krishna Bhatia","venue":"IEEE 2nd International Conference on Quantum Artificial Intelligence (QAI 2026)","href":"https://attend.ieee.org/qai-2026/"},
   {"year":2026,"status":"Accepted · Workshop paper","title":"Auditing Neural-Torus Preservation in Quantum Reservoirs: Geometry, Topology, and Input Accessibility","authors":"Krishna Bhatia","venue":"NeurReps @ NeurIPS 2026 · archival link pending","href":"https://openreview.net/profile?id=~Krishna_Bhatia1"},
+  {"year":2026,"status":"Accepted · Conference paper","title":"CS³R: A Dharma-Derived Framework for Sustainable and Spiritually Responsible Organizations","authors":"Krishna Bhatia","venue":"SUSCON XIII · 13th International Conference on Sustainability · IIM Shillong","href":"https://www.iimshillong.ac.in/events-and-conferences/conferences/suscon"},
   {
     year: 2026,
     status: "Published",
-    title: "Quantum-classical generative models for drug design",
-    authors: "Prateek Jain · Param Pathak · Krishna Bhatia · Shalini Devendrababu · Srinjoy Ganguly",
-    venue: "Quantum Machine Intelligence · Springer Nature",
-    href: "https://doi.org/10.1007/s42484-026-00356-x"
+    title: "Evaluating Near-Term Quantum Machine Learning for Face Recognition",
+    authors: "Krishna Bhatia · Praveen Kumar Chandaliya · Shalini Devendrababu",
+    venue: "Springer CCIS · ICAIFB 2025 proceedings (2026)",
+    href: "https://link.springer.com/book/10.1007/978-3-032-28138-8"
+  },
+  {
+    year: 2026,
+    status: "Accepted / Preprint",
+    title: "Quantum-Logic Tsetlin Machines: Interpretable Quantum Machine Learning with Commuting Projector Clauses",
+    authors: "Krishna Bhatia",
+    venue: "ISTM 2026 · arXiv:2608.18659",
+    href: "https://arxiv.org/abs/2608.18659"
+  },
+  {"year":2026,"status":"Accepted · Proceedings forthcoming","title":"Robust Reservoir Fusion for Multimodal Stress and Activity Recognition under Missing Sensors","authors":"Manya Ahuja · Krishna Bhatia · Chun-Yu Lin","venue":"ADCIS 2026 · Paper 833 · Springer LNNS proceedings forthcoming","href":"https://scrs.in/conference/adcis2026/page/ADCIS_2026_Program_Schedule"},
+  {"year":2026,"status":"Preprint","title":"Seasonal and Quantum-inspired Models for Neutron Monitor Time Series Forecasting","authors":"Krishna Bhatia · Shalini Devendrababu · Srinjoy Ganguly","venue":"Computing Conference 2026 · arXiv:2609.30281","href":"https://arxiv.org/abs/2609.30281"},
+  {"year":2026,"status":"Accepted / Preprint","title":"QEVOLVE-Bench: A Seed Benchmark for Quantum SDK Evolution and Repair Planning","authors":"Krishna Bhatia · Gautami Sanjay Naik","venue":"Q-SET 2026 · arXiv:2609.29492","href":"https://arxiv.org/abs/2609.29492"},
+  {"year":2026,"status":"Accepted · Technical paper","title":"Quantum Reservoir Computing with a Temporal Convolutional Readout for Optical Equalization and Forecasting","authors":"Krishna Bhatia · Bhavin Makwana · Manjunath Joshi · Shalini Devendrababu","venue":"IEEE Quantum Week / QCE 2026 · QML track","href":"https://qce.quantum.ieee.org/2026/qce26-schedule/qml-schedule/"},
+  {
+    year: 2026,
+    status: "Accepted / Preprint",
+    title: "Domain-Aware Probability Sampling for Hybrid Quantum Systems using Bayesian Optimization",
+    authors: "Nicholas S. DiBrita · Jason Han · Krishna Bhatia · Younghyun Cho · Hengrui Luo · Tirthak Patel",
+    venue: "IEEE International Conference on Quantum Computing & Engineering (QCE) 2026",
+    href: "https://arxiv.org/abs/2510.00145"
+  },
+  {
+    year: 2026,
+    status: "Accepted / Preprint",
+    title: "Continuous Quantum Feedback Control via Kraus-Parameterized Belief Reinforcement Learning",
+    authors: "Priyanshi Singh · Krishna Bhatia",
+    venue: "QCRL 2026 @ IEEE Quantum Week / QCE 2026",
+    href: "https://arxiv.org/abs/2608.15715"
+  },
+  {"year":2026,"status":"Preprint / Conference poster","title":"Scaling Hindi Quantum Natural Language Processing through Automatic Pregroup Supertagging","authors":"Gautami Sanjay Naik · Krishna Bhatia · Mithun Paul Saint-Germain · H Aswath Babu","venue":"arXiv:2609.13721 · related QNLPAI 2026 poster","href":"https://arxiv.org/abs/2609.13721"},
+  {"year":2026,"status":"Conference poster","title":"QGENT: Semantic Parameter Generation for OOV Robustness in Quantum NLP","authors":"Gautami Sanjay Naik · Krishna Bhatia · Mithun Paul Saint-Germain · Aswath Babu H","venue":"QNLPAI 2026 · Poster programme","href":"https://qnlp.ai/speakers.html"},
+  {
+    year: 2026,
+    status: "Preprint",
+    title: "Hybrid LLM-Guided Search for Quantum Reservoir Architecture Design",
+    authors: "Krishna Bhatia · Gautami Sanjay Naik",
+    venue: "arXiv:2607.19506",
+    href: "https://arxiv.org/abs/2607.19506"
   },
   {
     year: 2026,
@@ -204,51 +235,11 @@ export const publications = [
   },
   {
     year: 2026,
-    status: "Published",
-    title: "Neonatal EEG Seizure Prediction with Quantum-Inspired Continuous-Variable (Bosonic) Reservoir Computing",
-    authors: "Krishna Bhatia · Chun-Yu Lin",
-    venue: "ICASSP 2026 · Quantum Machine Learning in Signal Processing and AI Workshop",
-    href: "https://doi.org/10.1109/ICASSP55912.2026.11460556"
-  },
-  {
-    year: 2026,
     status: "Accepted / Preprint",
     title: "Quantum Reservoir Computing with Physics-Informed Correction for Reduced-Order PDE Forecasting",
     authors: "Krishna Bhatia · Harsh · Shalini Devendrababu",
     venue: "QNRL @ WCCI 2026 · Springer CCIS 3063",
     href: "https://arxiv.org/abs/2608.23119"
-  },
-  {
-    year: 2026,
-    status: "Workshop Poster",
-    title: "Kraus Constrained Sequence Learning for Quantum Trajectories from Continuous Measurement",
-    authors: "Priyanshi Singh · Krishna Bhatia",
-    venue: "ICLR 2026 · Workshop poster",
-    href: "https://openreview.net/pdf?id=8lrEG5lqVB"
-  },
-  {
-    year: 2026,
-    status: "Accepted / Preprint",
-    title: "Quantum-Logic Tsetlin Machines: Interpretable Quantum Machine Learning with Commuting Projector Clauses",
-    authors: "Krishna Bhatia",
-    venue: "ISTM 2026 · arXiv:2608.18659",
-    href: "https://arxiv.org/abs/2608.18659"
-  },
-  {
-    year: 2026,
-    status: "Accepted / Preprint",
-    title: "Continuous Quantum Feedback Control via Kraus-Parameterized Belief Reinforcement Learning",
-    authors: "Priyanshi Singh · Krishna Bhatia",
-    venue: "QCRL 2026 @ IEEE Quantum Week / QCE 2026",
-    href: "https://arxiv.org/abs/2608.15715"
-  },
-  {
-    year: 2026,
-    status: "Accepted / Preprint",
-    title: "Domain-Aware Probability Sampling for Hybrid Quantum Systems using Bayesian Optimization",
-    authors: "Nicholas S. DiBrita · Jason Han · Krishna Bhatia · Younghyun Cho · Hengrui Luo · Tirthak Patel",
-    venue: "IEEE International Conference on Quantum Computing & Engineering (QCE) 2026",
-    href: "https://arxiv.org/abs/2510.00145"
   },
   {
     year: 2026,
@@ -260,27 +251,11 @@ export const publications = [
   },
   {
     year: 2026,
-    status: "Preprint",
-    title: "Hybrid LLM-Guided Search for Quantum Reservoir Architecture Design",
-    authors: "Krishna Bhatia · Gautami Sanjay Naik",
-    venue: "arXiv:2607.19506",
-    href: "https://arxiv.org/abs/2607.19506"
-  },
-  {
-    year: 2025,
-    status: "Preprint",
-    title: "Sustained Performance and Energy Accounting for Nonlinear Forecasting Across Classical and Simulated Quantum Models",
-    authors: "Avyay Kodali · Priyanshi Singh · Pranay Pandey · Krishna Bhatia · Shalini Devendrababu · Srinjoy Ganguly",
-    venue: "QIntern 2025 research output · arXiv:2510.25183",
-    href: "https://arxiv.org/abs/2510.25183"
-  },
-  {
-    year: 2026,
-    status: "Published",
-    title: "Evaluating Near-Term Quantum Machine Learning for Face Recognition",
-    authors: "Krishna Bhatia · Praveen Kumar Chandaliya · Shalini Devendrababu",
-    venue: "Springer CCIS · ICAIFB 2025 proceedings (2026)",
-    href: "https://link.springer.com/book/10.1007/978-3-032-28138-8"
+    status: "Presented",
+    title: "Quantum Reservoir Computing for Sustainable Forecasting of Cosmic-Ray Neutron Monitor Time Series",
+    authors: "Krishna Bhatia",
+    venue: "CHEP 2026 · Offline Data Processing: New Approaches",
+    href: "https://indico.cern.ch/event/1471803/"
   },
   {
     year: 2026,
@@ -292,12 +267,37 @@ export const publications = [
   },
   {
     year: 2026,
-    status: "Presented",
-    title: "Quantum Reservoir Computing for Sustainable Forecasting of Cosmic-Ray Neutron Monitor Time Series",
-    authors: "Krishna Bhatia",
-    venue: "CHEP 2026 · Offline Data Processing: New Approaches",
-    href: "https://indico.cern.ch/event/1471803/"
-  }
+    status: "Published",
+    title: "Neonatal EEG Seizure Prediction with Quantum-Inspired Continuous-Variable (Bosonic) Reservoir Computing",
+    authors: "Krishna Bhatia · Chun-Yu Lin",
+    venue: "ICASSP 2026 · Quantum Machine Learning in Signal Processing and AI Workshop",
+    href: "https://doi.org/10.1109/ICASSP55912.2026.11460556"
+  },
+  {
+    year: 2026,
+    status: "Workshop Poster",
+    title: "Kraus Constrained Sequence Learning for Quantum Trajectories from Continuous Measurement",
+    authors: "Priyanshi Singh · Krishna Bhatia",
+    venue: "ICLR 2026 · Workshop poster",
+    href: "https://openreview.net/pdf?id=8lrEG5lqVB"
+  },
+  {
+    year: 2026,
+    status: "Published",
+    title: "Quantum-classical generative models for drug design",
+    authors: "Prateek Jain · Param Pathak · Krishna Bhatia · Shalini Devendrababu · Srinjoy Ganguly",
+    venue: "Quantum Machine Intelligence · Springer Nature",
+    href: "https://doi.org/10.1007/s42484-026-00356-x"
+  },
+  {
+    year: 2025,
+    status: "Preprint",
+    title: "Sustained Performance and Energy Accounting for Nonlinear Forecasting Across Classical and Simulated Quantum Models",
+    authors: "Avyay Kodali · Priyanshi Singh · Pranay Pandey · Krishna Bhatia · Shalini Devendrababu · Srinjoy Ganguly",
+    venue: "QIntern 2025 research output · arXiv:2510.25183",
+    href: "https://arxiv.org/abs/2510.25183"
+  },
+  {"year":2025,"status":"Published · Book chapter","title":"Quantum Security in 6G Networks","authors":"Krishna (Krishna Bhatia) · Param Pathak","venue":"Sustainable Blind Quantum Computing · Walter de Gruyter · Chapter 11, pp. 273–304","href":"https://doi.org/10.1515/9783111264349-011"}
 ];
 
 export const software = [
